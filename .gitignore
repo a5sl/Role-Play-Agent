@@ -11,7 +11,7 @@
 
 /.idea
 /.streamlit
-
+/dev
 /data
 /vector_db
 
